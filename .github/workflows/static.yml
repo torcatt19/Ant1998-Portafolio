@@ -1,0 +1,17 @@
+- name: Portafil
+  # You may pin to the exact commit or the version.
+  # uses: luisrodriguez-rgb/portafil@1d3b4859a7d433663dcab9526d80d1a2a2dd02a1
+  uses: luisrodriguez-rgb/portafil@v1.0.0
+  with:
+    # GitHub username whose contribution graph is animated.
+    github_user_name: 
+    # One .svg path per line, with options as a query string. Example:
+  dist/portafil-snake.svg?theme=paper
+  dist/portafil-snake-dark.svg?theme=ink&speed=fast
+  dist/portafil-pacman.svg?game=pacman&theme=cyberpunk
+Options: game (snake, life, pacman, invaders, tetris), theme (ink, paper, dark, light, cyberpunk, neon_cyan, amber_terminal),
+lang (en, es), mood (auto, off) and, for the snake, speed (normal, fast, relaxed), morph (matrix_viper, capsule, retro), pause (fast, medium, none).
+
+    outputs: 
+    # Token to read the calendar with the official GraphQL API. Empty = public third-party API.
+    github_token: # optional, default is ${{ github.token }}
